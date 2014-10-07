@@ -4,3 +4,5 @@ The via2rdf-java project is converting the VIA (XML) records into the JSON-DP fo
      VIA Record --> | JSON-DP representation | --> | Linked Data Mashup | --> LD4L RDF
         (XML)       |   (with Provenance)    |     |     (JSON-DP)      |       
                     --------------------------     ----------------------
+
+To better understand the data transformation and enrichment [see example](Example-of-conversion).
