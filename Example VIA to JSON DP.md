@@ -76,26 +76,38 @@ The same content can be serialized without provenance:
 
 	{
 		"via:work": {
+			"via:materials": "Handscroll; ink and gold on silk",
+			"via:image": {
+				"via:restrictedImage": "false",
+				"via:image": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
+			},
+			"via:culture": {
+				"via:term": "Japanese"
+			},
+			"via:dimension": "24.4 cm (9 5/8 in.)",
+			"via:repository": {
+				"via:name": "Harvard Art Museums"
+			},
+			"via:notes": "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia",
+			"via:style": {
+				"via:term": "Edo period, Early, 1615-1704"
+			},
+			"via:copyright": "? President and Fellows of Harvard College",
+			"via:thumbnail": {
+				"via:url": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
+			},
 			"via:place": {
 				"via:term": "Japan"
 			},
 			"via:topic": {
 				"via:term": "Calligraphy"
 			},
-			"via:culture": {
-				"via:term": "Japanese"
-			},
-			"via:repository": {
-				"via:name": "Harvard Art Museums"
-			},
 			"via:creator": {
 				"via:nationality": "Japanese",
 				"via:dates": "1648-1722",
 				"via:nameElement": "Konoe, Motohiro"
 			},
-			"via:style": {
-				"via:term": "Edo period, Early, 1615-1704"
-			}
+			"via:freedate": "Early Edo period, late 17th century"
 		},
 		"via:recordId": "HUAM211406"
 	}
