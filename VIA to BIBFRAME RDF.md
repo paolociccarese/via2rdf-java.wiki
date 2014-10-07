@@ -3,7 +3,7 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
 ### Types 
 
-    "via:topic" / "via:term" = "Calligraphy" --> bf:Manuscript
+    "via:topic" > "via:term" = "Calligraphy" --> bf:Manuscript
 
 ### Authors
 
