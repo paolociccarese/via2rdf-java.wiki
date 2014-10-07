@@ -1,1 +1,3 @@
 The via2rdf-java project is converting the VIA (XML) records into the JSON-DP format which keep track of the provenance of every single bit of information. The JSON-DP format can be enriched with data coming from the Linked Data cloud and eventually translated into RDF (serialized in JSON-LD).
+
+     VIA Record (XML) ---> JSON-DP representatin ---> Linked Data Mashup ---> RDF
