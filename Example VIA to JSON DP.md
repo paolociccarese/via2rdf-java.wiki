@@ -6,6 +6,14 @@ Record in **JSON-DP format**:
 
 	[
 		{
+			"via:place": [
+				{
+					"@provenance": {
+						"pav:importedFrom": "Via Records"
+					},
+					"via:term": "Japan"
+				}
+			],
 			"via:topic": [
 				{
 					"@provenance": {
@@ -39,8 +47,8 @@ Record in **JSON-DP format**:
 					"@provenance": {
 						"pav:importedFrom": "Via Records"
 					},
-					"via:dates": "1566-1626",
-					"via:nameElement": "Kanze, Tadachika"
+					"via:dates": "1648-1722",
+					"via:nameElement": "Konoe, Motohiro"
 				}
 			],
 			"via:style": [
