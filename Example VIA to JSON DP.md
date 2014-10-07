@@ -75,9 +75,13 @@ The JSON-DP format tracks the provenance for each piece of information. So if we
 The same content can be serialized without provenance:
 
 	{
-                "via:recordId": "HUAM211406",
+		"via:recordId": "HUAM211406",
 		"via:work": {
 			"via:materials": "Handscroll; ink and gold on silk",
+			"via:dimension": "24.4 cm (9 5/8 in.)",
+			"via:freedate": "Early Edo period, late 17th century",
+			"via:notes": "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia",
+			"via:copyright": "? President and Fellows of Harvard College",
 			"via:image": {
 				"via:restrictedImage": "false",
 				"via:image": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
@@ -85,15 +89,12 @@ The same content can be serialized without provenance:
 			"via:culture": {
 				"via:term": "Japanese"
 			},
-			"via:dimension": "24.4 cm (9 5/8 in.)",
 			"via:repository": {
 				"via:name": "Harvard Art Museums"
 			},
-			"via:notes": "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia",
 			"via:style": {
 				"via:term": "Edo period, Early, 1615-1704"
 			},
-			"via:copyright": "? President and Fellows of Harvard College",
 			"via:thumbnail": {
 				"via:url": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
 			},
@@ -107,7 +108,6 @@ The same content can be serialized without provenance:
 				"via:nationality": "Japanese",
 				"via:dates": "1648-1722",
 				"via:nameElement": "Konoe, Motohiro"
-			},
-			"via:freedate": "Early Edo period, late 17th century"
+			}
 		}
 	}
