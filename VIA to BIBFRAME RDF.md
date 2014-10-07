@@ -17,6 +17,8 @@ Where [bf:Topic](http://bibframe.org/vocab/Topic.html).
 
 ### Notes
 
-    "via:notes" --> [bf:note](http://bibframe.org/vocab/note.html)
+    "via:notes" --> bf:note
+
+Where [bf:note](http://bibframe.org/vocab/note.html)
 
 ### Repository
