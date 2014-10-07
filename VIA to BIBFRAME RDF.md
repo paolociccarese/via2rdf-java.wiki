@@ -5,16 +5,18 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
 ### Types 
 
-    "via:workType" = "Calligraphy" --> bf:Manuscript
+    "via:workType" = "Calligraphy" --> [bf:Manuscript](http://bibframe.org/vocab/Manuscript.html)
 
 ### Topics
 
      "via:topic" > "via:term" --> bf:Topic
 
+Where [bf:Topic](http://bibframe.org/vocab/Topic.html).
+
 ### Authors
 
 ### Notes
 
-    "via:notes" --> bf:note
+    "via:notes" --> [bf:note](http://bibframe.org/vocab/note.html)
 
 ### Repository
