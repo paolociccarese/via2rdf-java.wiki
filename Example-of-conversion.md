@@ -1,4 +1,6 @@
-Example of conversion...
+Original **VIA record**:
+
+...
 
 Record in **JSON-DP format**:
 
