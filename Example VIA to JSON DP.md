@@ -53,3 +53,5 @@ Record in **JSON-DP format**:
 			]
 		}
 	]
+
+The JSON-DP format tracks the provenance for each piece of information. So if we use the above content as input for a service of Linked Data mashup, some of the content and it's provenance will be updated.
