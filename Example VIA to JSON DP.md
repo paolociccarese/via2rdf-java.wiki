@@ -75,6 +75,7 @@ The JSON-DP format tracks the provenance for each piece of information. So if we
 The same content can be serialized without provenance:
 
 	{
+                "via:recordId": "HUAM211406",
 		"via:work": {
 			"via:materials": "Handscroll; ink and gold on silk",
 			"via:image": {
@@ -108,6 +109,5 @@ The same content can be serialized without provenance:
 				"via:nameElement": "Konoe, Motohiro"
 			},
 			"via:freedate": "Early Edo period, late 17th century"
-		},
-		"via:recordId": "HUAM211406"
+		}
 	}
