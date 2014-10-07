@@ -3,9 +3,11 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
     "via:recordId" --> PREFIX + Identifier
 
-### Types 
+### Work Types 
 
-    "via:workType" = "Calligraphy" --> [bf:Manuscript](http://bibframe.org/vocab/Manuscript.html)
+    "via:workType" = "Calligraphy" --> bf:genre?
+
+Where [bf:genre](http://bibframe.org/vocab/genre.html)
 
 ### Topics
 
