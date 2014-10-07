@@ -7,4 +7,8 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
 ### Authors
 
+### Notes
+
+    "via:notes" --> bf:note
+
 ### Repository
