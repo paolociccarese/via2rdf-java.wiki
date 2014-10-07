@@ -8,10 +8,17 @@ Record in **JSON-DP format**:
 		"via:recordId": "HUAM211406",
 		"via:work": {
 			"via:materials": "Handscroll; ink and gold on silk",
-			"via:dimension": "24.4 cm (9 5/8 in.)",
 			"via:freedate": "Early Edo period, late 17th century",
-			"via:notes": "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia",
+			"via:dimension": "24.4 cm (9 5/8 in.)",
 			"via:copyright": "? President and Fellows of Harvard College",
+			"via:workTypes": [
+				"calligraphy",
+				"handscroll"
+			],
+			"via:notes": [
+				"Signature: Konoe Motohiro; date: 1688 (colophon)",
+				"Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
+			],
 			"via:image": {
 				"via:restrictedImage": "false",
 				"via:image": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
@@ -25,11 +32,11 @@ Record in **JSON-DP format**:
 			"via:style": {
 				"via:term": "Edo period, Early, 1615-1704"
 			},
-			"via:thumbnail": {
-				"via:url": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
-			},
 			"via:place": {
 				"via:term": "Japan"
+			},
+			"via:thumbnail": {
+				"via:url": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
 			},
 			"via:topic": {
 				"via:term": "Calligraphy"
