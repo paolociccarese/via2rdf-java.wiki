@@ -5,7 +5,11 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
 ### Types 
 
-    "via:topic" > "via:term" = "Calligraphy" --> bf:Manuscript
+    "via:workType" = "Calligraphy" --> bf:Manuscript
+
+### Topics
+
+     "via:topic" > "via:term" --> bf:Topic
 
 ### Authors
 
