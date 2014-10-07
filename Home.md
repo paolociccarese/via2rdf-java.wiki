@@ -5,4 +5,4 @@ The via2rdf-java project is converting the VIA (XML) records into the JSON-DP fo
         (XML)       |   (with Provenance)    |     |     (JSON-DP)      |       
                     --------------------------     ----------------------
 
-To better understand the data transformation and enrichment [see example](Example-of-conversion).
+To better understand the data transformation and enrichment [see example](Example-VIA-to-JSON-DP).
