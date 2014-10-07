@@ -63,7 +63,7 @@ Record in **JSON-DP format** (with Provenance):
 					]
 				}
 			],
-			"via:identifier": "HUAM211406",
+			"via:recordId": "HUAM211406",
 			"@provenance": {
 				"pav:importedFrom": "Via Records"
 			}
@@ -97,5 +97,5 @@ The same content can be serialized without provenance:
 				"via:term": "Edo period, Early, 1615-1704"
 			}
 		},
-		"via:identifier": "HUAM211406"
+		"via:recordId": "HUAM211406"
 	}
