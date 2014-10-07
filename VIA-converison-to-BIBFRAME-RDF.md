@@ -1,5 +1,4 @@
-When 
+### Types 
 
-    "via:topic" / "via:term" = "Calligraphy"
+    "via:topic" / "via:term" = "Calligraphy" --> bf:Manuscript
 
-the record will be translated to a bf:Manuscript.
