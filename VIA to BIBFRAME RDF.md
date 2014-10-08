@@ -7,7 +7,7 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
     "via:workType" = "Calligraphy" --> bf:genre?
 
-Where [bf:genre](http://bibframe.org/vocab/genre.html)
+Where [bf:genre](http://bibframe.org/vocab/genre.html), which currently has [Category](http://bibframe.org/vocab/Category.html) as range.
 
 ### Topics
 
@@ -15,7 +15,25 @@ Where [bf:genre](http://bibframe.org/vocab/genre.html)
 
 Where [bf:Topic](http://bibframe.org/vocab/Topic.html).
 
+     bf:subject [ a bf:Topic ;
+            bf:authorizedAccessPoint "Armed Services Vocational Aptitude Battery--Study guides" ;
+            bf:hasAuthority [ a madsrdf:Authority,
+                        madsrdf:ComplexSubject ;
+                    madsrdf:authoritativeLabel "Armed Services Vocational Aptitude Battery--Study guides" ] ;
+            bf:label "Armed Services Vocational Aptitude Battery--Study guides" ];
+
 ### Authors
+
+     "via:creator" --> bf:creator
+
+Where [bf:creator](http://bibframe.org/vocab/creator.html).
+
+     bf:creator [ a bf:Person ;
+            bf:authorizedAccessPoint "Konoe, Motohiro" ;
+            bf:hasAuthority [ a madsrdf:Authority ;
+                    madsrdf:authoritativeLabel "Konoe, Motohiro" ] ;
+            bf:label "Konoe, Motohiro" ] .
+
 
 ### Notes
 
