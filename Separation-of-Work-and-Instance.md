@@ -48,7 +48,7 @@ Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBF
 And here is the attempt of conversion to BIBFRAME
 
 ```
-    <http://id.loc.gov/resources/bibs/17082740> a bf:Manuscript, bf:Work ; 
+    <http://ld4l.harvard.edu/resources/via/00000001> a bf:Manuscript, bf:Work ; 
        bf:creator [ a bf:Person ;
             bf:authorizedAccessPoint "Konoe, Motohiro" ;
             bf:hasAuthority [ a madsrdf:Authority ;
