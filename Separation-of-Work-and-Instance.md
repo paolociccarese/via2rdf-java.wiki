@@ -34,9 +34,9 @@ Here is the Work:
 				"via:dates": "1648-1722",
 				"via:nameElement": "Konoe, Motohiro"
 			},
-                        "via:repository": {
-                                "via:name": "Harvard Art Museums"
-                        }
+			"via:repository": {
+				"via:name": "Harvard Art Museums"
+			}
 		}
 	}
 
