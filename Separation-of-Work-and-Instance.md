@@ -60,10 +60,10 @@ And here is the attempt of conversion to BIBFRAME
             bf:categoryType "?" ;
             bf:categoryValue "Handscroll" ] . 
        bf:genre [  a bf:Category ;
-            bf:authorizedAccessPoint "Calligraphy" ;
+            bf:authorizedAccessPoint "Ink and gold on silk" ;
             bf:categorySource "?" ;
             bf:categoryType "?" ;
-            bf:categoryValue "Calligraphy" ] . 
+            bf:categoryValue "Ink and gold on silk" ] . 
        bf:originPlace [ a bf:Place ;
             bf:authorizedAccessPoint "Japan" ;
             bf:hasAuthority [ a madsrdf:Authority,
