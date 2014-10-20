@@ -3,6 +3,10 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
     "via:recordId" --> PREFIX + Identifier
 
+### Work
+
+    "via:work" --> bf:Work
+
 ### Work Types 
 
     "via:workType" = "Calligraphy" --> bf:genre?
