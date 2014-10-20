@@ -61,4 +61,7 @@ And here is the attempt of conversion to BIBFRAME
             bf:label "Calligraphy" ];
        bf:note "Signature: Konoe Motohiro; date: 1688 (colophon)",
             "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
+       bf:hasInstance [ a bf:Instance ;
+            bf:dimensions "24.4 cm (9 5/8 in.)" ] .
+
 
