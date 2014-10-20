@@ -77,6 +77,6 @@ And here is the attempt of conversion to BIBFRAME
        bf:hasInstance [ 
             <http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc> 
                    a bf:Instance, bf:Image ;
-            bf:providerStatement "Harvard Art Museums" ] .
+            bf:providerStatement "Harvard University Library" ] .
 
 
