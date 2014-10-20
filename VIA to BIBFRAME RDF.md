@@ -13,6 +13,21 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
 Where [bf:genre](http://bibframe.org/vocab/genre.html), which currently has [Category](http://bibframe.org/vocab/Category.html) as range.
 
+### Place
+
+    "via:place": { --> bf:Place
+         "via:term": "Japan"
+    },
+
+Where [bf:Place](http://bibframe.org/vocab/Place.html).
+
+    a bf:Place ;
+         bf:authorizedAccessPoint "Japan" ;
+         bf:hasAuthority [ a madsrdf:Authority,
+              madsrdf:ComplexSubject ;
+              madsrdf:authoritativeLabel "Japan" ] ;
+         bf:label "Japan" 
+
 ### Topics
 
      "via:topic" > "via:term" --> bf:Topic
