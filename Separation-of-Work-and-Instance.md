@@ -45,7 +45,8 @@ And here is the attempt of conversion to BIBFRAME
             bf:authorizedAccessPoint "Konoe, Motohiro" ;
             bf:hasAuthority [ a madsrdf:Authority ;
                     madsrdf:authoritativeLabel "Konoe, Motohiro" ] ;
-            bf:label "Konoe, Motohiro" ] .   
+            bf:label "Konoe, Motohiro" ] . 
+       bf:genre [ Calligraphy?, Handscroll?] .  
        bf:originPlace [ a bf:Place ;
             bf:authorizedAccessPoint "Japan" ;
             bf:hasAuthority [ a madsrdf:Authority,
@@ -58,4 +59,6 @@ And here is the attempt of conversion to BIBFRAME
                     madsrdf:ComplexSubject ;
                     madsrdf:authoritativeLabel "Calligraphy" ] ;
             bf:label "Calligraphy" ];
+       bf:note "Signature: Konoe Motohiro; date: 1688 (colophon)",
+	    "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
 
