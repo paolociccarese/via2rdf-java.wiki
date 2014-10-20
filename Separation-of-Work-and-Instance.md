@@ -48,7 +48,7 @@ Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBF
 And here is the attempt of conversion to BIBFRAME
 
 ```
-    <http://ld4l.harvard.edu/resources/via/00000001> a bf:Manuscript, bf:Work ; 
+    <http://ld4l.harvard.edu/resources/via/HUAM211406> a bf:Manuscript, bf:Work ; 
        bf:creator [ a bf:Person ;
             bf:authorizedAccessPoint "Konoe, Motohiro" ;
             bf:hasAuthority [ a madsrdf:Authority ;
@@ -75,7 +75,8 @@ And here is the attempt of conversion to BIBFRAME
             bf:dimensions "24.4 cm (9 5/8 in.)" ] .
 
        bf:hasInstance [ 
-            <http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc> a bf:Instance, bf:Image ;
+            <http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc> 
+                   a bf:Instance, bf:Image ;
             bf:providerStatement "Harvard Art Museums" ] .
 
 
