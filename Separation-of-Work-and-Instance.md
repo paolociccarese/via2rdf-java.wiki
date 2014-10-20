@@ -1,7 +1,5 @@
 Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBFRAME Instance. 
 
-Here is the Work:
-
 	{
 		"via:recordId": "HUAM211406",
 		"via:work": {
@@ -17,14 +15,24 @@ Here is the Work:
 				"Signature: Konoe Motohiro; date: 1688 (colophon)",
 				"Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
 			],
+			"via:image": {
+				"via:restrictedImage": "false",
+				"via:image": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
+			},
 			"via:culture": {
 				"via:term": "Japanese"
+			},
+			"via:repository": {
+				"via:name": "Harvard Art Museums"
 			},
 			"via:style": {
 				"via:term": "Edo period, Early, 1615-1704"
 			},
 			"via:place": {
 				"via:term": "Japan"
+			},
+			"via:thumbnail": {
+				"via:url": "http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc"
 			},
 			"via:topic": {
 				"via:term": "Calligraphy"
@@ -33,9 +41,6 @@ Here is the Work:
 				"via:nationality": "Japanese",
 				"via:dates": "1648-1722",
 				"via:nameElement": "Konoe, Motohiro"
-			},
-			"via:repository": {
-				"via:name": "Harvard Art Museums"
 			}
 		}
 	}
