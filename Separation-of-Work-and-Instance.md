@@ -60,5 +60,5 @@ And here is the attempt of conversion to BIBFRAME
                     madsrdf:authoritativeLabel "Calligraphy" ] ;
             bf:label "Calligraphy" ];
        bf:note "Signature: Konoe Motohiro; date: 1688 (colophon)",
-	    "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
+            "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
 
