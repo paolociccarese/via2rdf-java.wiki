@@ -33,7 +33,10 @@ Here is the Work:
 				"via:nationality": "Japanese",
 				"via:dates": "1648-1722",
 				"via:nameElement": "Konoe, Motohiro"
-			}
+			},
+                        "via:repository": {
+                                "via:name": "Harvard Art Museums"
+                        }
 		}
 	}
 
@@ -63,6 +66,7 @@ And here is the attempt of conversion to BIBFRAME
             "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
        ----
        bf:hasInstance [ a bf:Instance ;
+            bf:providerStatement "Harvard Art Museums" ;
             bf:dimensions "24.4 cm (9 5/8 in.)" ] .
 
 
