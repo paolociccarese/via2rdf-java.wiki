@@ -54,7 +54,16 @@ And here is the attempt of conversion to BIBFRAME
             bf:hasAuthority [ a madsrdf:Authority ;
                     madsrdf:authoritativeLabel "Konoe, Motohiro" ] ;
             bf:label "Konoe, Motohiro" ] . 
-       bf:genre [ Calligraphy?, Handscroll?] .  
+       bf:genre [  a bf:Category ;
+            bf:authorizedAccessPoint "Handscroll" ;
+            bf:categorySource "?" ;
+            bf:categoryType "?" ;
+            bf:categoryValue "Handscroll" ] . 
+       bf:genre [  a bf:Category ;
+            bf:authorizedAccessPoint "Calligraphy" ;
+            bf:categorySource "?" ;
+            bf:categoryType "?" ;
+            bf:categoryValue "Calligraphy" ] . 
        bf:originPlace [ a bf:Place ;
             bf:authorizedAccessPoint "Japan" ;
             bf:hasAuthority [ a madsrdf:Authority,
