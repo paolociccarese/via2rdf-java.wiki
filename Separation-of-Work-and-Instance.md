@@ -1,4 +1,6 @@
-Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBFRAME Instance
+Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBFRAME Instance. 
+
+Here is the Work:
 
 	{
 		"via:recordId": "HUAM211406",
@@ -34,3 +36,26 @@ Starting from the JSON here, we can split what is BIBFRAME Work and what is BIBF
 			}
 		}
 	}
+
+And here is the attempt of conversion to BIBFRAME
+
+```
+    <http://id.loc.gov/resources/bibs/17082740> a bf:Manuscript, bf:Work ; 
+       bf:creator [ a bf:Person ;
+            bf:authorizedAccessPoint "Konoe, Motohiro" ;
+            bf:hasAuthority [ a madsrdf:Authority ;
+                    madsrdf:authoritativeLabel "Konoe, Motohiro" ] ;
+            bf:label "Konoe, Motohiro" ] .   
+       bf:originPlace [ a bf:Place ;
+            bf:authorizedAccessPoint "Japan" ;
+            bf:hasAuthority [ a madsrdf:Authority,
+                    madsrdf:ComplexSubject ;
+                    madsrdf:authoritativeLabel "Japan" ] ;
+            bf:label "Japan" ] .
+       bf:subject [ a bf:Topic ;
+            bf:authorizedAccessPoint "Calligraphy" ;
+            bf:hasAuthority [ a madsrdf:Authority,
+                    madsrdf:ComplexSubject ;
+                    madsrdf:authoritativeLabel "Calligraphy" ] ;
+            bf:label "Calligraphy" ];
+
