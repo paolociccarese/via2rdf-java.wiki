@@ -51,7 +51,7 @@ And here is the attempt of conversion to BIBFRAME
     <http://ld4l.harvard.edu/resources/via/HUAM211406> a bf:Manuscript, bf:Work ; 
        bf:creator [ a bf:Person ;
             bf:authorizedAccessPoint "Konoe, Motohiro" ;
-            bf:hasAuthority ? ;
+            bf:hasAuthority ?resource ;
             bf:label "Konoe, Motohiro" ] . 
        bf:genre [  a bf:Category ;
             bf:authorizedAccessPoint "Handscroll" ;
@@ -65,7 +65,7 @@ And here is the attempt of conversion to BIBFRAME
             bf:categoryValue "Ink and gold on silk" ] . 
        bf:originPlace [ a bf:Place ;
             bf:authorizedAccessPoint "Japan" ;
-            bf:hasAuthority ? ;
+            bf:hasAuthority ?resource ;
             bf:label "Japan" ] .
        bf:subject [ a bf:Topic ;
             bf:authorizedAccessPoint "Calligraphy" ;
