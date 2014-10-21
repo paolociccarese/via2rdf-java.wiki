@@ -56,12 +56,12 @@ And here is the attempt of conversion to BIBFRAME
        bf:genre [  a bf:Category ;
             bf:authorizedAccessPoint "Handscroll" ;
             bf:categorySource "?" ;
-            bf:categoryType "?" ;
+            bf:categoryType "form" ;
             bf:categoryValue "Handscroll" ] . 
        bf:genre [  a bf:Category ;
             bf:authorizedAccessPoint "Ink and gold on silk" ;
             bf:categorySource "?" ;
-            bf:categoryType "?" ;
+            bf:categoryType "carrier" ;
             bf:categoryValue "Ink and gold on silk" ] . 
        bf:originPlace [ a bf:Place ;
             bf:authorizedAccessPoint "Japan" ;
