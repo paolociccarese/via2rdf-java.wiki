@@ -75,7 +75,6 @@ And here is the attempt of conversion to BIBFRAME
             bf:label "Calligraphy" ];
        bf:note "Signature: Konoe Motohiro; date: 1688 (colophon)",
             "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
-       ----
        bf:hasInstance [ a bf:Instance ;
             bf:distribution [ a bf:Provider
                  bf:providerName [ a bf:Organization
@@ -84,11 +83,12 @@ And here is the attempt of conversion to BIBFRAME
             ] ;
             bf:providerStatement "Harvard Art Museums" ;
             bf:dimensions "24.4 cm (9 5/8 in.)" ] .
-       ----
-       Digital image Work
 
+And for the digital image:
 
-       bf:hasInstance [ 
+       <http://ld4l.harvard.edu/resources/via/HUAM211406/2> a bf:Work ;
+         bf:derivedFrom <http://ld4l.harvard.edu/resources/via/HUAM211406> ;
+         bf:hasInstance [ 
             <http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc> 
                    a bf:Instance, bf:Electronic, bf:Image ;
              bf:distribution [ a bf:Provider
