@@ -83,9 +83,9 @@ And here is the attempt of conversion to BIBFRAME
             ] ;
             bf:providerStatement "Harvard Art Museums" ;
             bf:dimensions "24.4 cm (9 5/8 in.)" ] .
-
+```
 And for the digital image:
-
+```
        <http://ld4l.harvard.edu/resources/via/HUAM211406/2> a bf:Work ;
          bf:derivedFrom <http://ld4l.harvard.edu/resources/via/HUAM211406> ;
          bf:hasInstance [ 
