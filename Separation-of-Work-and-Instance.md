@@ -91,7 +91,7 @@ And for the digital image:
          bf:derivedFrom <http://ld4l.harvard.edu/resources/via/HUAM211406> ;
          bf:hasInstance [ 
             <http://nrs.harvard.edu/urn-3:HUAM:INV007402_dynmc> 
-                   a bf:Instance, bf:Electronic, bf:Image ;
+                   a bf:Instance, bf:Electronic, xx:Image ;
              bf:distribution [ a bf:Provider
                  bf:providerName [ a bf:Organization
                       bf:label "Harvard University Library" 
