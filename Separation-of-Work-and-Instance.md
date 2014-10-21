@@ -98,5 +98,7 @@ And for the digital image:
                  ] .
             ] ;
             bf:providerStatement "Harvard University Library" ] .
+```
 
+http://dbpedia.org/page/Konoe_Motohiro
 
