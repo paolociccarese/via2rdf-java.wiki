@@ -73,8 +73,9 @@ And here is the attempt of conversion to BIBFRAME
                     madsrdf:ComplexSubject ;
                     madsrdf:authoritativeLabel "Calligraphy" ] ;
             bf:label "Calligraphy" ];
-       bf:note "Signature: Konoe Motohiro; date: 1688 (colophon)",
-            "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
+       bf:note 
+         "Signature: Konoe Motohiro; date: 1688 (colophon)",
+         "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"
        bf:hasInstance [ a bf:Instance ;
             bf:distribution [ a bf:Provider
                  bf:providerName [ a bf:Organization
