@@ -47,4 +47,4 @@
 ```
 ### Transformations
 
- [1. VIA2BIBFRAME: Identifier](/1.-VIA2BIBFRAME:-Identifier)
+ [1. VIA2BIBFRAME: Identifier](./1.-VIA2BIBFRAME:-Identifier)
