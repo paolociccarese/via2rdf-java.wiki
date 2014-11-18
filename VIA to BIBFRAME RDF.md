@@ -54,6 +54,7 @@
 * [5. VIA2BIBFRAME: Authors](./5.-VIA2BIBFRAME:-Authors)
 * [6. VIA2BIBFRAME: Notes](./6.-VIA2BIBFRAME:-Notes)
 * [7. VIA2BIBFRAME: Instances](./7.-VIA2BIBFRAME:-Instances)
+* [8. VIA2BIBFRAME: Dimensions}(./8.-VIA2BIBFRAME:-Dimensions)
 
 ### Result in JSON-LD
 ```
