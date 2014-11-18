@@ -1,6 +1,7 @@
 ### Example of VIA record
 ```
 {
+    "via:recordId": "HUAM211406",
     "via:work": {
         "via:materials": "Handscroll; ink and gold on silk",
         "via:image": {
@@ -41,8 +42,7 @@
             "via:dates": "1648-1722",
             "via:nameElement": "Konoe, Motohiro"
         }
-    },
-    "via:recordId": "HUAM211406"
+    }
 }
 ```
 
