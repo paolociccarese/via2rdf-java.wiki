@@ -88,7 +88,17 @@
       }
    },
    "bf:note":["Signature: Konoe Motohiro; date: 1688 (colophon)",
-      "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"]
+      "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"],
+   "bf:hasInstance": [
+        {
+            "@type":["bf:Instance","bf:ThreeDimensionalObject","??:Handscroll"],
+            ...
+        },
+        {
+            "@type":["bf:Instance","bf:StillImage"],
+            ...
+        }
+    ]
 }
 ```
 
