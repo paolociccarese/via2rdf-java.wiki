@@ -93,7 +93,7 @@
    "bf:hasInstance": [
         {
             "@type":["bf:Instance","bf:ThreeDimensionalObject","??:Handscroll"],
-            ...
+            bf:dimensions "24.4 cm (9 5/8 in.)"
         },
         {
             "@type":["bf:Instance","bf:StillImage"],
