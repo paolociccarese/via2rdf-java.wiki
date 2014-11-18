@@ -3,10 +3,24 @@ Given a namespace prefix such as, for example, http://ld4l.harvard.edu/resources
 
     "via:recordId" --> PREFIX + Identifier
 
+So
+
+    "via:recordId": "HUAM211406" --> http://ld4l.harvard.edu/resources/via/HUAM211406
+
 ### Work
 
     "via:work" --> bf:Work
 
+So
+
+    http://ld4l.harvard.edu/resources/via/HUAM211406 a bf:Work .
+
+Or
+
+    {
+        "@id":"http://ld4l.harvard.edu/resources/via/HUAM211406",
+        "@type":"bf:Work"
+    }
 ### Work Types 
 
     "via:workType" = "Calligraphy" --> bf:genre?
