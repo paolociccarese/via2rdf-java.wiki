@@ -23,6 +23,7 @@ Or
         "@id":"http://ld4l.harvard.edu/resources/via/HUAM211406",
         "@type":"bf:Work"
     }
+
 ### Work Types 
 
     "via:workType" = "Calligraphy" --> bf:genre?
@@ -43,6 +44,35 @@ Where [bf:Place](http://bibframe.org/vocab/Place.html).
               madsrdf:ComplexSubject ;
               madsrdf:authoritativeLabel "Japan" ] ;
          bf:label "Japan" 
+
+So
+
+    #Turtle
+    http://ld4l.harvard.edu/resources/via/HUAM211406 a bf:Work ;
+       bf:place [
+          a bf:Place ;
+          bf:authorizedAccessPoint "Japan" ;
+          bf:hasAuthority [ a madsrdf:Authority,
+             madsrdf:ComplexSubject ;
+             madsrdf:authoritativeLabel "Japan" ] ;
+          bf:label "Japan" ] .
+
+And
+
+    #JSON-LD
+    {
+        "@id":"http://ld4l.harvard.edu/resources/via/HUAM211406",
+        "@type":"bf:Work"
+        "bf:place": {
+            "@type":"bf:Place",
+            "bf:label":"Japan"
+            "bf:authorizedAccessPoint":"Japan",
+            "bf:hasAuthority": {
+                 "@type":["madsrdf:Authority","madsrdf:ComplexSubject"],
+                 "madsrdf:authoritativeLabel":"Japan"
+            } 
+        }
+    }
 
 ### Topics
 
