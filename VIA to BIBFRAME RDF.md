@@ -55,4 +55,40 @@
 * [6. VIA2BIBFRAME: Notes](./6.-VIA2BIBFRAME:-Notes)
 * [7. VIA2BIBFRAME: Instances](./7.-VIA2BIBFRAME:-Instances)
 
+### Result in JSON-LD
+```
+{
+    "@id":"http://ld4l.harvard.edu/resources/via/HUAM211406",
+    "@type":"bf:Work",
+    "bf:place": {
+        "@type":"bf:Place",
+        "bf:label":"Japan",
+        "bf:authorizedAccessPoint":"Japan",
+        "bf:hasAuthority": {
+             "@type":["madsrdf:Authority","madsrdf:ComplexSubject"],
+             "madsrdf:authoritativeLabel":"Japan"
+        } 
+    },
+    "bf:subject": { 
+      "@type":"bf:Topic",
+      "bf:label":"Armed Services Vocational Aptitude Battery--Study guides",
+      "bf:authorizedAccessPoint":"Armed Services Vocational Aptitude Battery--Study guides",
+      "bf:hasAuthority": { 
+         "@type":["madsrdf:Authority", "madsrdf:ComplexSubject"],
+         "madsrdf:authoritativeLabel":"Armed Services Vocational Aptitude Battery--Study guides"
+      }
+   },
+   "bf:creator": { 
+      "@type":"bf:Person",
+      "bf:label":"Konoe, Motohiro",
+      "bf:authorizedAccessPoint":"Konoe, Motohiro",
+      "bf:hasAuthority": { 
+         "@type":["madsrdf:Authority","madsrdf:authoritativeLabel"],
+         "madsrdf:authoritativeLabel":"Konoe, Motohiro"
+      }
+   },
+   "bf:note":["Signature: Konoe Motohiro; date: 1688 (colophon)",
+      "Credit Line: Harvard Art Museums/Arthur M. Sackler Museum, Bequest of the Hofer Collection of the Arts of Asia"]
+}
+```
 
