@@ -48,3 +48,11 @@
 ### Transformations
 
  [1. VIA2BIBFRAME: Identifier](./1.-VIA2BIBFRAME:-Identifier)
+ [2. VIA2BIBFRAME: Work](./2.-VIA2BIBFRAME:-Work)
+ [3. VIA2BIBFRAME: Place](./3.-VIA2BIBFRAME:-Place)
+ [4. VIA2BIBFRAME: Topics](./4.-VIA2BIBFRAME:-Topics)
+ [5. VIA2BIBFRAME: Authors](./5.-VIA2BIBFRAME:-Authors)
+ [6. VIA2BIBFRAME: Notes](./6.-VIA2BIBFRAME:-Notes)
+ [7. VIA2BIBFRAME: Instances](./7.-VIA2BIBFRAME:-Instances)
+
+
