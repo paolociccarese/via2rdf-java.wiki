@@ -1,0 +1,1 @@
+In order to more precisely identify the nature of the instance we could rely on external vocabularies such as the Getty (http://vocab.getty.edu/). 
