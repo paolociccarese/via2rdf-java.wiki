@@ -22,8 +22,13 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["sculpture","figurine"]
 ["sculpture","statuette"]
 
+["calligraphy"]
 ["calligraphy","handscroll"]
 ["calligraphy","album leaf"]
+
+["handscroll"]
+
+
 ```
 
 ```
@@ -35,14 +40,12 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["plaque"]
 ["vessel"]
 ["sherd"]
-["calligraphy"]
 ["medical instrument"]
 ["cover"]
 ["manuscript folio"]
 ["costume"]
 ["medal"]
 ["lighting device"]
-["handscroll"]
 ["comb"]
 ["textile"]
 ["rug"]
