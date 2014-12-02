@@ -97,7 +97,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300010262)
 ["plaque"]
 ```
 
-**### 10. ["medal"] **
+### 10. ["medal"] 
 **medals**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=medal&logic=AND&note=&english=N&prev_page=1&subjectid=300046025)
 at [Getty LOD](http://vocab.getty.edu/aat/300046025)
