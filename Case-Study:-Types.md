@@ -79,8 +79,16 @@ at [Getty LOD](http://vocab.getty.edu/aat/300041273)
 ["print"]
 ```
 
+### 8. ["manuscript"] 
+--> manuscripts (document genre)    <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=manuscript&logic=AND&note=&page=1&subjectid=300028569)
+at [Getty LOD](http://vocab.getty.edu/aat/300028569)
+
 ```
 ["manuscript"]
+```
+
+```
 ["plaque"]
 ["medal"]
 ["armor"]
