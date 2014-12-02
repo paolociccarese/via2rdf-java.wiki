@@ -143,7 +143,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028051)
 ```
 
 ### 15. ["textile"] 
-** textile materials **
+**textile materials**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=textile&logic=AND&note=&page=1&subjectid=300231565)
 at [Getty LOD](http://vocab.getty.edu/aat/300231565)
 
@@ -152,7 +152,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300231565)
 ```
 
 ### 16. ["rug"] 
-**  rugs (textiles)  **
+**rugs (textiles)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=rug&logic=AND&note=&page=1&subjectid=300185749)
 at [Getty LOD](http://vocab.getty.edu/aat/300185749)
 
@@ -160,9 +160,30 @@ at [Getty LOD](http://vocab.getty.edu/aat/300185749)
 ["rug"]
 ```
 
+### 17. ["tablet"] 
+**tablets (information artifacts)**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=tablet&logic=AND&note=&page=1&subjectid=300028879)
+at [Getty LOD](http://vocab.getty.edu/aat/300028879)
+
 ```
 ["tablet"]
+```
+
+### 18. ["jewelry"] 
+**jewelry**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=jewelry&logic=AND&note=&page=1&subjectid=300209286)
+at [Getty LOD](http://vocab.getty.edu/aat/300209286)
+
+```
 ["jewelry"]
+```
+
+### 18. ["fragment"] 
+**fragments (object portions)**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=fragment&logic=AND&note=&english=N&prev_page=1&subjectid=300117130)
+at [Getty LOD](http://vocab.getty.edu/aat/300117130)
+
+```
 ["fragment"]
 ```
 
