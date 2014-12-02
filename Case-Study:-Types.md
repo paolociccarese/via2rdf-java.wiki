@@ -45,6 +45,14 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 ["photograph","negative"]
 ["photograph","slide"]
 
+```
+
+["drawing"] -->
+drawings (visual works)  <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=drawing&logic=AND&note=&page=1&subjectid=300033973)<br/>
+at [Getty LOD](http://vocab.getty.edu/aat/300033973)
+
+```
 ["drawing"]
 ["drawing","album page"]
 
