@@ -205,14 +205,22 @@ at [Getty LOD](http://vocab.getty.edu/aat/300037682)
 ["mirror"]
 ```
 
+### 22. ["sherd"]
+**mirrors**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sherd&logic=AND&note=&english=N&prev_page=1&subjectid=300117132)
+at [Getty LOD](http://vocab.getty.edu/aat/300117132)
+
+```
+["sherd"]
+```
+
 ```
 ["manuscript folio"]
 ["funerary sculpture"]
-["box"]
+["box"] - Many
 ["tool\/equipment"]
-["vessel"]
-["sherd"]
-["medical instrument"]
+["vessel"] - Many
+["medical instrument"] - NO
 ["cover"]
 ["manuscript folio"]
 ["costume"]
