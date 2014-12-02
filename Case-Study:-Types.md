@@ -214,6 +214,8 @@ at [Getty LOD](http://vocab.getty.edu/aat/300117132)
 ["sherd"]
 ```
 
+### Others
+
 ```
 ["manuscript folio"]
 ["funerary sculpture"]
