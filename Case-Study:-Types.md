@@ -4,7 +4,7 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 
 ### 1. ["painting"] 
 --> paintings (visual works) <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=painting&logic=AND&note=&page=1&subjectid=300033618)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=painting&logic=AND&note=&page=1&subjectid=300033618)
 at [Getty LOD](http://vocab.getty.edu/aat/300033618)
 
 ```
@@ -16,7 +16,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300033618)
 
 ### 2. ["calligraphy"] 
 --> calligraphy (visual works) <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=calligraphy&logic=AND&note=&english=N&prev_page=1&subjectid=300266660)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=calligraphy&logic=AND&note=&english=N&prev_page=1&subjectid=300266660)
 at [Getty LOD](http://vocab.getty.edu/aat/300266660)
 
 ```
@@ -27,7 +27,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300266660)
 
 ### 3. ["handscroll"] 
 --> handscrolls  <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=handscroll&logic=AND&note=&page=1&subjectid=300178463)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=handscroll&logic=AND&note=&page=1&subjectid=300178463)
 at [Getty LOD](http://vocab.getty.edu/aat/300178463)
 
 ```
@@ -36,7 +36,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300178463)
 
 ### 4. ["photograph"] 
 --> photographs  <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=photograph&logic=AND&note=&page=1&subjectid=300046300)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=photograph&logic=AND&note=&page=1&subjectid=300046300)
 at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 
 ```
@@ -48,7 +48,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 
 ### 5. ["drawing"] 
 --> drawings (visual works)  <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=drawing&logic=AND&note=&page=1&subjectid=300033973)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=drawing&logic=AND&note=&page=1&subjectid=300033973)
 at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 
 ```
@@ -58,7 +58,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 
 ### 6. ["sculpture"] 
 --> sculpture (visual work)   <br/>
-at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sculpture&logic=AND&note=&page=1&subjectid=300047090)<br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sculpture&logic=AND&note=&page=1&subjectid=300047090)
 at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 
 ```
