@@ -115,7 +115,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300036745)
 ["armor"]
 ```
 
-### 11. ["architectural element"] 
+### 12. ["architectural element"] 
 **architectural elements**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=architectural&logic=AND&note=&english=N&prev_page=1&subjectid=300000885)
 at [Getty LOD](http://vocab.getty.edu/aat/300000885)
@@ -124,9 +124,25 @@ at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 ["architectural element"]
 ```
 
+### 13. ["coin"] 
+**coins (money)**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=coin&logic=AND&note=&page=1&subjectid=300037222)
+at [Getty LOD](http://vocab.getty.edu/aat/300037222)
+
 ```
 ["coin"]
+```
+
+### 14. ["book"] 
+**books**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=book&logic=AND&note=&page=1&subjectid=300028051)
+at [Getty LOD](http://vocab.getty.edu/aat/300028051)
+
+```
 ["book"]
+```
+
+```
 ["textile"]
 ["rug"]
 ["tablet"]
