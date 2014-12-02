@@ -127,6 +127,10 @@ at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 ```
 ["coin"]
 ["book"]
+["textile"]
+["rug"]
+["tablet"]
+["jewelry"]
 ```
 
 ```
@@ -135,7 +139,6 @@ at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 ["funerary sculpture"]
 ["box"]
 ["tool\/equipment"]
-
 ["vessel"]
 ["sherd"]
 ["medical instrument"]
@@ -144,11 +147,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 ["costume"]
 ["lighting device"]
 ["comb"]
-["textile"]
-["rug"]
 ["album folio"]
-["tablet"]
-["jewelry"]
 ["mirror"]
 ["tessera"]
 ```
