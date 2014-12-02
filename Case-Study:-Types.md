@@ -88,11 +88,43 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028569)
 ["manuscript"]
 ```
 
+### 9. ["plaque"] 
+--> manuscripts (document genre)    <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=plaque&logic=AND&note=&page=1&subjectid=300010262)
+at [Getty LOD](http://vocab.getty.edu/aat/300010262)
+
 ```
 ["plaque"]
+```
+
+### 10. ["medal"] 
+--> medals <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=medal&logic=AND&note=&english=N&prev_page=1&subjectid=300046025)
+at [Getty LOD](http://vocab.getty.edu/aat/300046025)
+
+```
 ["medal"]
+```
+
+### 11. ["armor"] 
+-->  armor (protective wear)  <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=armor&logic=AND&note=&page=1&subjectid=300036745)
+at [Getty LOD](http://vocab.getty.edu/aat/300036745)
+
+```
 ["armor"]
+```
+
+### 11. ["architectural element"] 
+-->   architectural elements   <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=architectural&logic=AND&note=&english=N&prev_page=1&subjectid=300000885)
+at [Getty LOD](http://vocab.getty.edu/aat/300000885)
+
+```
 ["architectural element"]
+```
+
+```
 ["coin"]
 ["book"]
 ```
