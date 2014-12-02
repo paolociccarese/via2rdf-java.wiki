@@ -2,8 +2,13 @@ In order to more precisely identify the nature of the instance we could rely on 
 
 After analyzing 583 records, 45 different types (or types combinations) have been found:
 
+["painting"] -->
+paintings (visual works) <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=painting&logic=AND&note=&page=1&subjectid=300033618)<br/>
+at [Getty LOD](http://vocab.getty.edu/aat/300033618)
+
+
 ```
-["painting"]
 ["painting","fan"]
 ["painting","album leaf"]
 ["painting with calligraphy"]
