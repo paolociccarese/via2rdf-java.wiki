@@ -196,6 +196,15 @@ at [Getty LOD](http://vocab.getty.edu/aat/300236397)
 ["comb"]
 ```
 
+### 21. ["mirror"] 
+**mirrors**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=mirror&logic=AND&note=&page=1&subjectid=300037682)
+at [Getty LOD](http://vocab.getty.edu/aat/300037682)
+
+```
+["mirror"]
+```
+
 ```
 ["manuscript folio"]
 ["funerary sculpture"]
@@ -209,6 +218,5 @@ at [Getty LOD](http://vocab.getty.edu/aat/300236397)
 ["costume"]
 ["lighting device"]
 ["album folio"]
-["mirror"]
 ["tessera"]
 ```
