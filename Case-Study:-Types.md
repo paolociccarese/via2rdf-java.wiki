@@ -8,6 +8,12 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["painting","album leaf"]
 ["painting with calligraphy"]
 
+["calligraphy"]
+["calligraphy","handscroll"]
+["calligraphy","album leaf"]
+
+["handscroll"]
+
 ["photograph"]
 ["photograph","negative"]
 ["photograph","slide"]
@@ -21,14 +27,6 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["sculpture","bust"]
 ["sculpture","figurine"]
 ["sculpture","statuette"]
-
-["calligraphy"]
-["calligraphy","handscroll"]
-["calligraphy","album leaf"]
-
-["handscroll"]
-
-
 ```
 
 ```
