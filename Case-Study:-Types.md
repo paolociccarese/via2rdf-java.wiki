@@ -228,5 +228,5 @@ at [Getty LOD](http://vocab.getty.edu/aat/300117132)
 ["costume"]
 ["lighting device"]
 ["album folio"]
-["tessera"]
+["tessera"] - tesserae (mosaic components)?
 ```
