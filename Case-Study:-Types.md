@@ -56,8 +56,8 @@ at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 ["drawing","album page"]
 ```
 
-["sculpture"] -->
-sculpture (visual work)   <br/>
+### 6. ["sculpture"] 
+--> sculpture (visual work)   <br/>
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sculpture&logic=AND&note=&page=1&subjectid=300047090)<br/>
 at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 
