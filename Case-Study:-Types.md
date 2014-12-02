@@ -34,8 +34,8 @@ at [Getty LOD](http://vocab.getty.edu/aat/300178463)
 ["handscroll"]
 ```
 
-["photograph"] -->
-photographs  <br/>
+### 4. ["photograph"] 
+--> photographs  <br/>
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=photograph&logic=AND&note=&page=1&subjectid=300046300)<br/>
 at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 
@@ -46,8 +46,8 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 
 ```
 
-["drawing"] -->
-drawings (visual works)  <br/>
+### 5. ["drawing"] 
+--> drawings (visual works)  <br/>
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=drawing&logic=AND&note=&page=1&subjectid=300033973)<br/>
 at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 
