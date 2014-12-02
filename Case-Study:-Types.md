@@ -178,13 +178,22 @@ at [Getty LOD](http://vocab.getty.edu/aat/300209286)
 ["jewelry"]
 ```
 
-### 18. ["fragment"] 
+### 19. ["fragment"] 
 **fragments (object portions)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=fragment&logic=AND&note=&english=N&prev_page=1&subjectid=300117130)
 at [Getty LOD](http://vocab.getty.edu/aat/300117130)
 
 ```
 ["fragment"]
+```
+
+### 20. ["comb"] 
+**combs (grooming tools)**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=comb&logic=AND&note=&english=N&prev_page=1&subjectid=300236397)
+at [Getty LOD](http://vocab.getty.edu/aat/300236397)
+
+```
+["comb"]
 ```
 
 ```
@@ -199,7 +208,6 @@ at [Getty LOD](http://vocab.getty.edu/aat/300117130)
 ["manuscript folio"]
 ["costume"]
 ["lighting device"]
-["comb"]
 ["album folio"]
 ["mirror"]
 ["tessera"]
