@@ -35,7 +35,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300178463)
 ```
 
 ### 4. ["photograph"] 
---> photographs  <br/>
+**photographs**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=photograph&logic=AND&note=&page=1&subjectid=300046300)
 at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 
@@ -47,7 +47,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046300)
 ```
 
 ### 5. ["drawing"] 
---> drawings (visual works)  <br/>
+**drawings (visual works)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=drawing&logic=AND&note=&page=1&subjectid=300033973)
 at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 
@@ -57,7 +57,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300033973)
 ```
 
 ### 6. ["sculpture"] 
---> sculpture (visual work)   <br/>
+**sculpture (visual work)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sculpture&logic=AND&note=&page=1&subjectid=300047090)
 at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 
@@ -71,7 +71,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 ```
 
 ### 7. ["print"] 
---> prints (visual works)    <br/>
+**prints (visual works)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=print&logic=AND&note=&page=1&subjectid=300041273)
 at [Getty LOD](http://vocab.getty.edu/aat/300041273)
 
@@ -80,7 +80,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300041273)
 ```
 
 ### 8. ["manuscript"] 
---> manuscripts (document genre)    <br/>
+**manuscripts (document genre)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=manuscript&logic=AND&note=&page=1&subjectid=300028569)
 at [Getty LOD](http://vocab.getty.edu/aat/300028569)
 
@@ -89,7 +89,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028569)
 ```
 
 ### 9. ["plaque"] 
---> manuscripts (document genre)    <br/>
+**manuscripts (document genre)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=plaque&logic=AND&note=&page=1&subjectid=300010262)
 at [Getty LOD](http://vocab.getty.edu/aat/300010262)
 
@@ -97,8 +97,8 @@ at [Getty LOD](http://vocab.getty.edu/aat/300010262)
 ["plaque"]
 ```
 
-### 10. ["medal"] 
---> medals <br/>
+**### 10. ["medal"] **
+**medals**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=medal&logic=AND&note=&english=N&prev_page=1&subjectid=300046025)
 at [Getty LOD](http://vocab.getty.edu/aat/300046025)
 
@@ -107,7 +107,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046025)
 ```
 
 ### 11. ["armor"] 
--->  armor (protective wear)  <br/>
+**armor (protective wear)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=armor&logic=AND&note=&page=1&subjectid=300036745)
 at [Getty LOD](http://vocab.getty.edu/aat/300036745)
 
@@ -116,7 +116,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300036745)
 ```
 
 ### 11. ["architectural element"] 
--->   architectural elements   <br/>
+**architectural elements**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=architectural&logic=AND&note=&english=N&prev_page=1&subjectid=300000885)
 at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 
