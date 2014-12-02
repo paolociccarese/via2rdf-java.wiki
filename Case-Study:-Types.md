@@ -68,20 +68,40 @@ at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 ["sculpture","bust"]
 ["sculpture","figurine"]
 ["sculpture","statuette"]
+```
 
+### 7. ["print"] 
+--> prints (visual works)    <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=print&logic=AND&note=&page=1&subjectid=300041273)
+at [Getty LOD](http://vocab.getty.edu/aat/300041273)
+
+```
+["print"]
+```
+
+```
+["manuscript"]
+["plaque"]
+["medal"]
+["armor"]
+["architectural element"]
+["coin"]
+["book"]
+```
+
+```
 ["manuscript folio"]
 ["fragment"]
 ["funerary sculpture"]
 ["box"]
 ["tool\/equipment"]
-["plaque"]
+
 ["vessel"]
 ["sherd"]
 ["medical instrument"]
 ["cover"]
 ["manuscript folio"]
 ["costume"]
-["medal"]
 ["lighting device"]
 ["comb"]
 ["textile"]
@@ -89,12 +109,6 @@ at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 ["album folio"]
 ["tablet"]
 ["jewelry"]
-["print"]
-["manuscript"]
 ["mirror"]
-["armor"]
-["architectural element"]
-["coin"]
-["book"]
 ["tessera"]
 ```
