@@ -7,12 +7,19 @@ paintings (visual works) <br/>
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=painting&logic=AND&note=&page=1&subjectid=300033618)<br/>
 at [Getty LOD](http://vocab.getty.edu/aat/300033618)
 
-
 ```
+["painting"]
 ["painting","fan"]
 ["painting","album leaf"]
 ["painting with calligraphy"]
+```
 
+["calligraphy"] -->
+calligraphy (visual works) <br/>
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=calligraphy&logic=AND&note=&english=N&prev_page=1&subjectid=300266660)<br/>
+at [Getty LOD](http://vocab.getty.edu/aat/300266660)
+
+```
 ["calligraphy"]
 ["calligraphy","handscroll"]
 ["calligraphy","album leaf"]
