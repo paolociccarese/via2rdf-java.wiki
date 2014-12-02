@@ -27,9 +27,7 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["sculpture","bust"]
 ["sculpture","figurine"]
 ["sculpture","statuette"]
-```
 
-```
 ["manuscript folio"]
 ["fragment"]
 ["funerary sculpture"]
