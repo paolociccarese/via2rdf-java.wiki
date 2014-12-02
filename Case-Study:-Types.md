@@ -3,13 +3,20 @@ In order to more precisely identify the nature of the instance we could rely on 
 After analyzing 583 records, 45 different types (or types combinations) have been found:
 
 ```
-["manuscript folio"]
+["painting"]
+["painting","fan"]
 ["painting","album leaf"]
+["painting with calligraphy"]
+```
+
+```
+["manuscript folio"]
+
 ["fragment"]
 ["calligraphy","handscroll"]
 ["funerary sculpture"]
 ["box"]
-["painting","fan"]
+
 ["drawing","album page"]
 ["tool\/equipment"]
 ["sculpture","statuette"]
@@ -17,8 +24,8 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["vessel"]
 ["sherd"]
 ["calligraphy"]
-["painting"]
-["painting with calligraphy"]
+
+
 ["sculpture","figurine"]
 ["medical instrument"]
 ["cover"]
