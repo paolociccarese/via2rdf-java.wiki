@@ -7,40 +7,41 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["painting","fan"]
 ["painting","album leaf"]
 ["painting with calligraphy"]
+
+["photograph"]
+["photograph","negative"]
+["photograph","slide"]
+
+["drawing"]
+["drawing","album page"]
+
+["sculpture"]
+["sculpture","mask"]
+["sculpture","head"]
+["sculpture","figurine"]
 ```
 
 ```
 ["manuscript folio"]
-
 ["fragment"]
 ["calligraphy","handscroll"]
 ["funerary sculpture"]
 ["box"]
-
-["drawing","album page"]
 ["tool\/equipment"]
 ["sculpture","statuette"]
 ["plaque"]
 ["vessel"]
 ["sherd"]
 ["calligraphy"]
-
-
-["sculpture","figurine"]
 ["medical instrument"]
 ["cover"]
-["photograph"]
 ["calligraphy","album leaf"]
 ["manuscript folio"]
 ["costume"]
 ["medal"]
-["photograph","negative"]
 ["lighting device"]
 ["handscroll"]
-["sculpture"]
-["sculpture","mask"]
 ["comb"]
-["drawing"]
 ["textile"]
 ["rug"]
 ["album folio"]
@@ -49,12 +50,10 @@ After analyzing 583 records, 45 different types (or types combinations) have bee
 ["print"]
 ["manuscript"]
 ["mirror"]
-["photograph","slide"]
 ["armor"]
 ["sculpture","bust"]
 ["architectural element"]
 ["coin"]
 ["book"]
-["sculpture","head"]
 ["tessera"]
 ```
