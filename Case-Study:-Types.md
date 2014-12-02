@@ -142,16 +142,32 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028051)
 ["book"]
 ```
 
+### 15. ["textile"] 
+** textile materials **
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=textile&logic=AND&note=&page=1&subjectid=300231565)
+at [Getty LOD](http://vocab.getty.edu/aat/300231565)
+
 ```
 ["textile"]
+```
+
+### 16. ["rug"] 
+**  rugs (textiles)  **
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=rug&logic=AND&note=&page=1&subjectid=300185749)
+at [Getty LOD](http://vocab.getty.edu/aat/300185749)
+
+```
 ["rug"]
+```
+
+```
 ["tablet"]
 ["jewelry"]
+["fragment"]
 ```
 
 ```
 ["manuscript folio"]
-["fragment"]
 ["funerary sculpture"]
 ["box"]
 ["tool\/equipment"]
