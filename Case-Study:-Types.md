@@ -79,7 +79,27 @@ at [Getty LOD](http://vocab.getty.edu/aat/300047090)
 ["sculpture","statuette"]
 ```
 
-### 8. ["print"] 
+### 8. ["figurine"] 
+**figurines**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=figurine&logic=AND&note=&english=N&prev_page=1&subjectid=300047455)
+at [Getty LOD](http://vocab.getty.edu/aat/300047455)
+
+```
+["figurine"]
+["figurines"]
+```
+
+### 9. ["statuette"] 
+**statuettes (statues)**
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=statuette&logic=AND&note=&english=N&prev_page=1&subjectid=300312262)
+at [Getty LOD](http://vocab.getty.edu/aat/300312262)
+
+```
+["statuette"]
+["statuettes"]
+```
+
+### 10. ["print"] 
 **prints (visual works)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=print&logic=AND&note=&page=1&subjectid=300041273)
 at [Getty LOD](http://vocab.getty.edu/aat/300041273)
@@ -88,7 +108,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300041273)
 ["print"]
 ```
 
-### 9. ["manuscript"] 
+### 11. ["manuscript"] 
 **manuscripts (document genre)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=manuscript&logic=AND&note=&page=1&subjectid=300028569)
 at [Getty LOD](http://vocab.getty.edu/aat/300028569)
@@ -97,7 +117,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028569)
 ["manuscript"]
 ```
 
-### 10. ["plaque"] 
+### 12. ["plaque"] 
 **manuscripts (document genre)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=plaque&logic=AND&note=&page=1&subjectid=300010262)
 at [Getty LOD](http://vocab.getty.edu/aat/300010262)
@@ -106,7 +126,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300010262)
 ["plaque"]
 ```
 
-### 11. ["medal"] 
+### 13. ["medal"] 
 **medals**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=medal&logic=AND&note=&english=N&prev_page=1&subjectid=300046025)
 at [Getty LOD](http://vocab.getty.edu/aat/300046025)
@@ -115,7 +135,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300046025)
 ["medal"]
 ```
 
-### 12. ["armor"] 
+### 14. ["armor"] 
 **armor (protective wear)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=armor&logic=AND&note=&page=1&subjectid=300036745)
 at [Getty LOD](http://vocab.getty.edu/aat/300036745)
@@ -124,7 +144,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300036745)
 ["armor"]
 ```
 
-### 13. ["architectural element"] 
+### 15. ["architectural element"] 
 **architectural elements**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=architectural&logic=AND&note=&english=N&prev_page=1&subjectid=300000885)
 at [Getty LOD](http://vocab.getty.edu/aat/300000885)
@@ -133,7 +153,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300000885)
 ["architectural element"]
 ```
 
-### 14. ["coin"] 
+### 16. ["coin"] 
 **coins (money)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=coin&logic=AND&note=&page=1&subjectid=300037222)
 at [Getty LOD](http://vocab.getty.edu/aat/300037222)
@@ -142,7 +162,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300037222)
 ["coin"]
 ```
 
-### 15. ["book"] 
+### 17. ["book"] 
 **books**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=book&logic=AND&note=&page=1&subjectid=300028051)
 at [Getty LOD](http://vocab.getty.edu/aat/300028051)
@@ -151,7 +171,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028051)
 ["book"]
 ```
 
-### 16. ["textile"] 
+### 18. ["textile"] 
 **textile materials**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=textile&logic=AND&note=&page=1&subjectid=300231565)
 at [Getty LOD](http://vocab.getty.edu/aat/300231565)
@@ -160,7 +180,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300231565)
 ["textile"]
 ```
 
-### 17. ["rug"] 
+### 19. ["rug"] 
 **rugs (textiles)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=rug&logic=AND&note=&page=1&subjectid=300185749)
 at [Getty LOD](http://vocab.getty.edu/aat/300185749)
@@ -169,7 +189,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300185749)
 ["rug"]
 ```
 
-### 18. ["tablet"] 
+### 20. ["tablet"] 
 **tablets (information artifacts)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=tablet&logic=AND&note=&page=1&subjectid=300028879)
 at [Getty LOD](http://vocab.getty.edu/aat/300028879)
@@ -178,7 +198,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028879)
 ["tablet"]
 ```
 
-### 19. ["jewelry"] 
+### 21. ["jewelry"] 
 **jewelry**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=jewelry&logic=AND&note=&page=1&subjectid=300209286)
 at [Getty LOD](http://vocab.getty.edu/aat/300209286)
@@ -187,7 +207,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300209286)
 ["jewelry"]
 ```
 
-### 20. ["fragment"] 
+### 22. ["fragment"] 
 **fragments (object portions)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=fragment&logic=AND&note=&english=N&prev_page=1&subjectid=300117130)
 at [Getty LOD](http://vocab.getty.edu/aat/300117130)
@@ -196,7 +216,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300117130)
 ["fragment"]
 ```
 
-### 21. ["comb"] 
+### 23. ["comb"] 
 **combs (grooming tools)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=comb&logic=AND&note=&english=N&prev_page=1&subjectid=300236397)
 at [Getty LOD](http://vocab.getty.edu/aat/300236397)
@@ -205,7 +225,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300236397)
 ["comb"]
 ```
 
-### 22. ["mirror"] 
+### 24. ["mirror"] 
 **mirrors**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=mirror&logic=AND&note=&page=1&subjectid=300037682)
 at [Getty LOD](http://vocab.getty.edu/aat/300037682)
@@ -214,7 +234,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300037682)
 ["mirror"]
 ```
 
-### 23. ["sherd"]
+### 25. ["sherd"]
 **mirrors**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sherd&logic=AND&note=&english=N&prev_page=1&subjectid=300117132)
 at [Getty LOD](http://vocab.getty.edu/aat/300117132)
