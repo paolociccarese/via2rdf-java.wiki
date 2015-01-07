@@ -235,7 +235,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300037682)
 ```
 
 ### 25. ["sherd"]
-**mirrors**
+**sherds**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sherd&logic=AND&note=&english=N&prev_page=1&subjectid=300117132)
 at [Getty LOD](http://vocab.getty.edu/aat/300117132)
 
