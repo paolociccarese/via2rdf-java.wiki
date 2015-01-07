@@ -118,7 +118,7 @@ at [Getty LOD](http://vocab.getty.edu/aat/300028569)
 ```
 
 ### 12. ["plaque"] 
-**manuscripts (document genre)**
+**plaques (flat objects)**
 at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=plaque&logic=AND&note=&page=1&subjectid=300010262)
 at [Getty LOD](http://vocab.getty.edu/aat/300010262)
 
