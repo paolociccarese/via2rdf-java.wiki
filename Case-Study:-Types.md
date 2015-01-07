@@ -243,6 +243,15 @@ at [Getty LOD](http://vocab.getty.edu/aat/300117132)
 ["sherd"]
 ```
 
+### 25. ["costume"]
+**costume (mode of fashion) **
+at [Art & Architecture Thesaurus® Online ](http://www.getty.edu/vow/AATFullDisplay?find=sherd&logic=AND&note=&english=N&prev_page=1&subjectid=300178802)
+at [Getty LOD](http://vocab.getty.edu/aat/300178802)
+
+```
+["costume"]
+```
+
 ### Others
 
 ```
