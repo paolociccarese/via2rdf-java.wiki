@@ -106,3 +106,9 @@ To do so:
 
 Now the projects should be ready and you can, for instance, open Eclipse specifying MyFolder as workspace. Then you can 'import existing projects' and, by selecting once again the MyFolder, Eclipse will detect the two projects that can be imported.
 
+### Add the data
+The distribution does not include the actual record data. To add the data it is necessary to unzip the data archive in via2rdf-java. You will end up with something like:
+```
+via2rdf-java
+|-/data
+```
