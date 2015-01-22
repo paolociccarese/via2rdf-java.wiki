@@ -75,6 +75,28 @@ project(':dpf-java-core') {
     }
 }
 
+project(':via2rdf-java') {
+    apply plugin: 'java'
+    apply plugin: 'eclipse'
+    
+    group = 'via2rdf'
+    version = 1.0
+     
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        compile project (':json-dp-java')
+        compile project (':dpf-java-core')
+        compile group: 'com.googlecode.json-simple', name: 'json-simple', version: '1.1.1'
+        compile group: 'org.slf4j', name: 'slf4j-log4j12', version: '1.7.9'
+        compile 'org.apache.jena:jena-core:2.12.1'
+        compile 'org.apache.jena:jena-arq:2.12.1'
+        testCompile group: 'junit', name: 'junit', version: '4.+'
+    }
+}
+
 ```
 
 ### Setting up Eclipse
